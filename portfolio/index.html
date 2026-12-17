@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Sakani Sayanti, étudiante en génie logiciel.">
+  <title>Sakani Sayanti | Portfolio</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <header id="accueil">
+    <nav>
+      
+      <a href="#accueil"><strong>Accueil</strong></a>
+      <a href="#profil"><strong>À propos</strong></a>
+      <a href="#competences"><strong>Compétences</strong></a>
+      <a href="#projets"><strong>Projets</strong></a>
+      <a href="#parcours"><strong>Parcours</strong></a>
+      <a href="#contact"><strong>Contact</strong></a>
+      
+    </nav>
+    <strong>Sakani❤️</strong>
+    <div class="intro">
+      <div>
+        <p>Étudiante en génie logiciel</p>
+        <p>Bonjour, je suis</p>
+        <h1>Sakani Sayanti</h1>
+        <p>Future ingénieure en intelligence artificielle et robotique.</p>
+        <a class="bouton" href="#projets">Voir mes projets</a>
+        <a class="bouton" href="#contact">Me contacter</a>
+        <a class="bouton" href="cv.pdf" download>Télécharger mon CV</a>
+      </div>
+      <img src="images/photo.jpeg" alt="Photo de Sakani Sayanti" width="300px" height="200px">
+    </div>
+  </header>
+
+  <main>
+    <section id="profil">
+      <h2>À propos</h2>
+      <p>Je suis étudiante en deuxième année de génie logiciel. Motivée et passionnée par l’informatique, je souhaite me spécialiser en intelligence artificielle et en robotique.</p>
+    </section>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <ul class="competences">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Word</li>
+        <li>Travail en équipe</li>
+      </ul>
+    </section>
+
+    <section id="projets">
+      <h2>Projets</h2>
+      <div class="cartes"><article>
+      <h3>Portfolio personnel</h3>
+      <p>Site adapté au mobile qui présente mon profil, mes compétences et mon parcours. Réalisé en HTML, CSS et JavaScript.</p>
+    </article></div>
+    </section>
+
+    <section id="parcours">
+      <h2>Parcours</h2>
+      <div class="tableau">
+        <table>
+          <thead>
+            <tr><th scope="col">Période</th><th scope="col">Établissement</th><th scope="col">Diplôme / Formation</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>2025-2026</td>
+            <td>IPD</td><td>Licence 1 en génie logiciel</td></tr>
+            <tr><td>2025-2026</td>
+            <td>Bibocom Digital</td><td>Attestation de renforcement de capacités et de digitalisation</td></tr>
+            <tr><td>2024-2025</td>
+            <td>Lycée privé Kibala</td><td>Baccalauréat</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><a href="mailto:sayantisakani@gmail.com">sayantisakani@gmail.com</a><br>
+         <a href="tel:+221784884218">+221 78 488 42 18</a></p>
+      <form id="formulaire">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" required>
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" required></textarea>
+        <button class="bouton" type="submit">Préparer l’e-mail</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Sakani Sayanti</footer>
+
+  <script>
+    document.getElementById('formulaire').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const nom = document.getElementById('nom').value;
+      const message = document.getElementById('message').value;
+      location.href = 'mailto:sayantisakani@gmail.com?subject=' +
+        encodeURIComponent('Message de ' + nom) +
+        '&body=' + encodeURIComponent(message);
+    });
+  </script>
+</body>
+</html>
